@@ -1,0 +1,827 @@
+
+<!doctype html>
+<html lang="zh-cmn-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=800px, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, viewport-fit=cover">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<title>你好塔州</title>
+<meta name="description" content="你好塔州同城分类信息平台">
+<link rel="stylesheet" href="source/plugin/xigua_hb/static/pc/style.css?8mhG">
+<link rel="stylesheet" href="source/plugin/xigua_hb/static/css/swiper.min.css?7mhG">
+<link rel="stylesheet" href="source/plugin/xigua_hb/static/iconfont.css?7mhG">
+<style>.tagsS:empty{display:none!important}
+.swiper-pagination-bullet-active{background:#fff}
+.card_car_tag.blue,[class*=" blue"]{background:rgba(0, 0, 0, 0.06);border:1px solid rgba(0, 0, 0, 0.06)}
+.card_car_tag.blue i,[class*=" blue"] i{color:#000000;}
+.card_car_tag.blue1 {background:rgba(33, 150, 243, 0.08);border:1px solid rgba(33, 150, 243, 0.08)}
+.card_car_tag.blue1 i {color:rgba(33, 150, 243, 1)}
+.card_car_tag.blue2 {background:rgba(66, 189, 86, 0.06);border:1px solid rgba(66, 189, 86, 0.06)}
+.card_car_tag.blue2 i {color:#42bd56}
+.card_car_tag.blue3 {background:rgba(137, 160, 180, 0.06);border:1px solid rgba(137, 160, 180, 0.06)}
+.card_car_tag.blue3 i {color:#89a0b4}
+.card_car_tag.blue4 {background:rgba(232, 88, 10, 0.06);border:1px solid rgba(232, 88, 10, 0.06)}
+.card_car_tag.blue4 i {color:#e8580a}
+.card_car_tag.blue5 {background:rgba(219, 176, 101, 0.06);border:1px solid rgba(219, 176, 101, 0.06)}
+.card_car_tag.blue5 i {color:#dbb065}
+.card_car_tag.blue6 {background:rgba(255, 193, 27, 0.06);border:1px solid rgba(255, 193, 27, 0.06)}
+.card_car_tag.blue6 i {color:#ffc11b}
+.card_car_tag.blue0 {background:rgba(247, 143, 143, 0.06);border:1px solid rgba(247, 143, 143, 0.06)}
+.card_car_tag.blue0 i {color:#f78f8f}
+.ifoset{font-family:DINAlternate-Bold;src:local("DINAlternate-Bold"),url(source/plugin/xigua_hb/static/css/DINAlternate-Bold.ttf) format("truetype")}
+.card_activity_tag.orange{background:#000000;color:#fff}.main_color{color:#000000!important}
+.hover_sidebar{background:rgba(0, 0, 0, 0.06);color:#000000!important}.mod_lv.is-red{background:rgba(0, 0, 0, 0.06)!important;color:#000000!important;border:1px solid rgba(0, 0, 0, 0.06)}
+.dialog-wrap .btn-err:active,.dialog-wrap .btn-err.active,.dialog-wrap .btn-err:hover,.dialog-wrap .btn.active,.dialog-wrap .btn:hover,.search-form.active,.search-form:hover,.show-industry .search-form,.quanzhi-more:hover,.quanzhi-more:active,.dialog-wrap .btn:active{border-color:#000000}.hover-layer .popover-right-triangle{border-left-color:#000000}
+.industry-box,.suggest-result,.asider-item-click .app-layer,.asider-item-click .layer,.city-choose .city-txt.active,.city-choose:hover .city-txt:after,.city-choose-layer{border:1px solid #000000;}
+.active,.zixun-item-bd:hover,.new-staff-box:hover,.txt:hover,.job-menu-sub .text a:hover,.quanzhi-more:hover,.quanzhi-recomand a:hover,.quanzhi-logo-txt,.hotsearch .list .items a:hover,.condition-box a:hover,.copyright .link-hover:hover,.footer-about dl dd a:hover,.dialog-wrap .btn-err.active,.dialog-wrap .btn-err:hover,.dialog-wrap .btn.active,.dialog-wrap .btn:hover,.dialog-wrap .dialog .dialog-ft .ft-btn:first-child,.dialog-wrap .dialog .dialog-ft .ft-btn:only-child,.suber-add-subsetup,.txt-link-more:hover,.third-key a:hover,.nav li a.publish,.tab .tab-li.active,.tab .tab-li:hover,.c-btn-primary .c-icon,.c-location-header-tips-success,.c-location-header-btn-in-active,.c-location-header-btn-in-active .c-icon,.item-bd .bd-txt a{color:#000000}
+.apply-btn,.job-video .nav li.cur a:after,.quanzhi-logo-txt:after,.quanzhi-logo-txt:before,.hover-layer .tip-txt,.nav li.cur a:after,.nav li a.publish:active,.tabs li.active:after{background-image:linear-gradient(45deg,#000000,#000000)}
+.votebtn,.head-tab .ht-tab-item.active:after,.main_bg,.fareitemactive,.areaitemactive,.moneyitemactive{background-color:#000000}
+.job-salary-box2 {margin-top: 10px;height:22px;overflow: hidden;}
+.job-bottom-u{position: absolute;bottom:10px;left: 10px;right:10px;}
+.job-bottom-u-avatar{display:inline-block;width:26px;height:26px;overflow:hidden;border-radius:50%;border:2px solid #f1f2f6;float:left;}
+.job-bottom-u-avatar img{display: block;border: none;width: 100%;height:100% !important;}
+.job-bottom-u .username {display: inline-block;height: 30px;line-height: 30px;overflow: hidden;font-size: 12px;margin-left: 5px;float: left;color:#606266;max-width:160px}
+.job-bottom-u .y{height: 30px;line-height: 30px;}
+.job-bottom-u .y .u-time, .job-bottom-u .y .u-views{font-size:12px;color:#606266;}
+.job-bottom-u .y .u-views{background: url(source/plugin/xigua_hb/static/pc/views.png) no-repeat;background-size: 12px 12px;padding-left: 16px;background-position: left center;}
+.vline:last-child{display:none}
+.quanzhi2 .recomand-content .index3 .item{margin-right:10px!important;margin-bottom:10px;width:274px}
+.quanzhi2 .recomand-content .index3 .item.item22:nth-child(4n){margin-right:0!important}
+.quanzhi2{padding:20px 36px;}
+.quanzhi2 .quanzhi-more{margin-top:0;font-size:14px;text-align:right}
+.quanzhi2 .quanzhi-more:hover{box-shadow:none}
+.index_3_top{height: 32px;line-height: 32px;font-size: 14px;margin-bottom: 13px;overflow:hidden}
+.index_3_top .vline{height: 12px;margin:10px;}
+.index_3_top h3:after{content: '';position: absolute;left: 0;top: 50%;transform: translateY(-50%);width: 4px;height: 18px;border-radius:1px;background-color:#000000 !important;}
+.index_3_top h3{position:relative;font-size:20px;padding-left:15px;margin-right:20px;}
+.img_three_list{width: 80px;height: 80px;float: left;margin-right: 10px;border-radius: 4px;}
+.item .towrow3.item-title{margin-bottom:0}
+</style><script>var IN_WECHAT = '',IN_PROG='', AVATAR = "http://www.taschinese.com/uc_server/avatar.php?uid=0&size=middle&ts=1", UID = '0', FORMHASH = 'd87b12e0', PLZINPUT = "请输入文字", BODA = '打电话', DELCONFIRM = '确定删除?', SUIBIANSHUO = '随便说点什么', HUIFU1 = '回复：', ERROR_TIP = '数据异常，请刷新页面再试';var loading = false, page = 1, _APPNAME = 'plugin.php', scrollto =0, plzinput_mobile = '请输入手机号码';
+var cookiepre = 'uZEV_2132_', cookiedomain = '', cookiepath = '/', IN_APP='', LISTINCR = '1', _URLEXT = '', GSITE='https://nihaotas.com/', MAXTAG = '9', MAXTAGTIP = "最多选9个标签", FASIXIN = '发私信消息', LXFS ='查看联系方式',CKXFF = '查看联系方式需支付<strong class="amount">', QRZF ='</strong>元<br>确认支付？', CKLXFS = '查看联系方式', ISADMINID = '', QUXIAO = '取消', SHANCHU = '删除', QUEDING = '确定', lm=false;</script>
+<script src="source/plugin/xigua_hb/static/lib/jquery-2.1.4.js?23mhG" type="text/javascript"></script>
+<script src="source/plugin/xigua_hb/static/js/swiper.min.js?mhG" type="text/javascript"></script>
+</head>
+<body>
+<div class="home-body"  >
+<div id="header">
+    <div class="inner home-inner clearfix" style="display:flex">
+        <div class="nav cl header_nav">
+    <ul class="cl"><li style="margin-left:20px"     >
+<a href="plugin.php?id=xigua_hb&ac=cat&cat_id=1" >房屋出租</a></li>
+<li style="margin-left:20px"     >
+<a href="plugin.php?id=xigua_hb&ac=cat&cat_id=2" >招聘求职</a></li>
+<li style="margin-left:20px"     >
+<a href="plugin.php?id=xigua_hb&ac=cat&cat_id=4" >交易市场</a></li>
+<li style="margin-left:20px"     >
+<a href="plugin.php?id=xigua_hb&ac=cat&cat_id=5" >汽车交易</a></li>
+<li style="margin-left:20px"     >
+<a href="plugin.php?id=xigua_hb&ac=cat&cat_id=6" >生意买卖</a></li>
+<li style="margin-left:20px"     >
+<a href="plugin.php?id=xigua_hb&ac=cat&cat_id=9" >机票转让</a></li>
+<li style="margin-left:20px"     >
+<a href="plugin.php?id=xigua_hb&ac=cat&cat_id=12" >机场接送</a></li>
+<li style="margin-left:20px"     >
+<a href="plugin.php?id=xigua_hb&ac=cat&cat_id=13" >万能求助</a></li>
+<li style="margin-left:20px"     >
+<a href="plugin.php?id=xigua_hb&ac=cat&cat_id=14" >本地服务</a></li>
+<li style="margin-left:20px"     >
+<a href="plugin.php?id=xigua_hb&ac=cat&cat_id=15" >商业推广</a></li>
+<li style="margin-left:20px"     >
+<a href="plugin.php?id=xigua_hb&ac=cat&cat_id=17" >民宿酒店</a></li>
+                                <li class="y header_user_vatar" style="">
+                    <div href="javascript:;" class="header_user_vatar_a"><img alt="" src="http://www.taschinese.com/uc_server/avatar.php?uid=0&size=middle&ts=1" onerror="this.error=null;this.src='source/plugin/xigua_hb/static/img/zhanwei.png'" class="img"></div>
+                    <div class="share-panel3">
+                        <div class="share-layer share-layer-comp">
+                            <div class="popover" style="height:1px">
+                                <i class="popover-tag popover-bottom-triangle" style="top:-2px"></i>
+                            </div>
+                            <div>
+                                <a class="logbtn" href="member.php?mod=logging&amp;action=login">立即登录</a>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                                                <li class="y" style="position:relative">
+                                        <a href="plugin.php?id=xigua_hb&ac=pub" class="publish">发布信息</a>
+                                    </li>
+                    </ul>
+        </div>
+    </div>
+</div>
+<div style="width:100%;height:70px;"></div>    <div class="main home-content" >
+        <div class="inner home-inner">
+            <div class="search-box ">
+                <div class="search-form clearfix ">
+                    <div  class="clearfix">
+                        <div class="search-form-con">
+                            <div class="position-sel search-form-ele">
+                                <i class="line"></i><span class="label-text search-form-ele"><em class="search-form-ele" id="searchv">信息</em><i class="icon more-down-icon"></i></span>
+                                <div class="industry-box">
+                                    <ul>
+                                        <li><a href="javascript:;" data-id="xigua_hb" data-ac="cat" data-txt="信息">信息</a></li>
+                                                                            <li><a href="javascript:;" data-id="xigua_hs" data-ac="hangye" data-txt="商家">商家</a></li>
+                                                                        </ul>
+                                </div>
+                            </div>
+                            <div class="ipt-wrap">
+                            <form class="z x_form" id="searchForm" method="get" action="plugin.php">
+                                <input type="hidden" name="id" value="xigua_hb">
+                                <input type="hidden" name="ac" value="cat">
+                                <input type="hidden" name="st" value="">
+                                <input type="hidden" name="idu" value="">
+                                <input type="text" name="keyword" autocomplete="off" maxlength="50" placeholder="找工作、找房子" value="" class="ipt-search search-form-ele">
+                            </form>
+                            </div>
+                            <div class="search-btn">
+                                <i class="icon search-icon"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>        <div class="inner home-inner page-core clearfix" style="margin-top:10px">
+            <div class="left job-classify" >
+                                <div class="box">
+                    <div class="first-item">
+                        <a href="plugin.php?id=xigua_hb&ac=cat&cat_id=1" class="query-item">房屋出租</a>
+                                                                        <a href="plugin.php?id=xigua_hb&ac=cat&cat_id=10" class="query-item">房租出租</a>
+                                                <a href="plugin.php?id=xigua_hb&ac=cat&cat_id=11" class="query-item">我想求租</a>
+                                                                    </div>
+                    <div class="job-menu-sub" style="top:0px;height:auto">
+                        <div class="popover">
+                            <i class="popover-left-triangle" style="top:5px;left:-35px;"></i>
+                                                    </div>
+                        <ul>
+                            <li class="clearfix">
+                                <div class="head-txt">房屋出租</div>
+                                <div class="text">
+                                                                                                            <a href="plugin.php?id=xigua_hb&ac=cat&cat_id=10" class="job-classify-btn">房租出租</a>
+                                                                        <a href="plugin.php?id=xigua_hb&ac=cat&cat_id=11" class="job-classify-btn">我想求租</a>
+                                                                                                        </div>
+                            </li>
+                                                                                                                                        </ul>
+                    </div>
+                </div>
+                                <div class="box">
+                    <div class="first-item">
+                        <a href="plugin.php?id=xigua_hb&ac=cat&cat_id=2" class="query-item">招聘求职</a>
+                                                                        <a href="plugin.php?id=xigua_hb&ac=cat&cat_id=7" class="query-item">招聘</a>
+                                                <a href="plugin.php?id=xigua_hb&ac=cat&cat_id=8" class="query-item">求职</a>
+                                                                    </div>
+                    <div class="job-menu-sub" style="top:40px;height:auto">
+                        <div class="popover">
+                            <i class="popover-left-triangle" style="top:5px;left:-35px;"></i>
+                                                    </div>
+                        <ul>
+                            <li class="clearfix">
+                                <div class="head-txt">招聘求职</div>
+                                <div class="text">
+                                                                                                            <a href="plugin.php?id=xigua_hb&ac=cat&cat_id=7" class="job-classify-btn">招聘</a>
+                                                                        <a href="plugin.php?id=xigua_hb&ac=cat&cat_id=8" class="job-classify-btn">求职</a>
+                                                                                                        </div>
+                            </li>
+                                                                                </ul>
+                    </div>
+                </div>
+                                <div class="box">
+                    <div class="first-item">
+                        <a href="plugin.php?id=xigua_hb&ac=cat&cat_id=4" class="query-item">交易市场</a>
+                                                                                            </div>
+                    <div class="job-menu-sub" style="top:80px;height:auto">
+                        <div class="popover">
+                            <i class="popover-left-triangle" style="top:5px;left:-35px;"></i>
+                                                    </div>
+                        <ul>
+                            <li class="clearfix">
+                                <div class="head-txt">交易市场</div>
+                                <div class="text">
+                                                                        <a href="plugin.php?id=xigua_hb&ac=cat&cat_id=4" class="job-classify-btn">交易市场</a>
+                                                                    </div>
+                            </li>
+                                                                                </ul>
+                    </div>
+                </div>
+                                <div class="box">
+                    <div class="first-item">
+                        <a href="plugin.php?id=xigua_hb&ac=cat&cat_id=5" class="query-item">汽车交易</a>
+                                                                                            </div>
+                    <div class="job-menu-sub" style="top:120px;height:auto">
+                        <div class="popover">
+                            <i class="popover-left-triangle" style="top:5px;left:-35px;"></i>
+                                                    </div>
+                        <ul>
+                            <li class="clearfix">
+                                <div class="head-txt">汽车交易</div>
+                                <div class="text">
+                                                                        <a href="plugin.php?id=xigua_hb&ac=cat&cat_id=5" class="job-classify-btn">汽车交易</a>
+                                                                    </div>
+                            </li>
+                                                                                </ul>
+                    </div>
+                </div>
+                                <div class="box">
+                    <div class="first-item">
+                        <a href="plugin.php?id=xigua_hb&ac=cat&cat_id=6" class="query-item">生意买卖</a>
+                                                                                            </div>
+                    <div class="job-menu-sub" style="top:160px;height:auto">
+                        <div class="popover">
+                            <i class="popover-left-triangle" style="top:5px;left:-35px;"></i>
+                                                    </div>
+                        <ul>
+                            <li class="clearfix">
+                                <div class="head-txt">生意买卖</div>
+                                <div class="text">
+                                                                        <a href="plugin.php?id=xigua_hb&ac=cat&cat_id=6" class="job-classify-btn">生意买卖</a>
+                                                                    </div>
+                            </li>
+                                                                                </ul>
+                    </div>
+                </div>
+                                <div class="box">
+                    <div class="first-item">
+                        <a href="plugin.php?id=xigua_hb&ac=cat&cat_id=9" class="query-item">机票转让</a>
+                                                                                            </div>
+                    <div class="job-menu-sub" style="top:200px;height:auto">
+                        <div class="popover">
+                            <i class="popover-left-triangle" style="top:5px;left:-35px;"></i>
+                                                    </div>
+                        <ul>
+                            <li class="clearfix">
+                                <div class="head-txt">机票转让</div>
+                                <div class="text">
+                                                                        <a href="plugin.php?id=xigua_hb&ac=cat&cat_id=9" class="job-classify-btn">机票转让</a>
+                                                                    </div>
+                            </li>
+                                                                                </ul>
+                    </div>
+                </div>
+                                <div class="box">
+                    <div class="first-item">
+                        <a href="https://nihaotas.com/plugin.php?id=xigua_hs&ac=hangye&hyid=56" class="query-item">机场接送</a>
+                                                                                            </div>
+                    <div class="job-menu-sub" style="top:240px;height:auto">
+                        <div class="popover">
+                            <i class="popover-left-triangle" style="top:5px;left:-35px;"></i>
+                                                    </div>
+                        <ul>
+                            <li class="clearfix">
+                                <div class="head-txt">机场接送</div>
+                                <div class="text">
+                                                                        <a href="https://nihaotas.com/plugin.php?id=xigua_hs&ac=hangye&hyid=56" class="job-classify-btn">机场接送</a>
+                                                                    </div>
+                            </li>
+                                                                                </ul>
+                    </div>
+                </div>
+                                <div class="box">
+                    <div class="first-item">
+                        <a href="plugin.php?id=xigua_hb&ac=cat&cat_id=13" class="query-item">万能求助</a>
+                                                                                            </div>
+                    <div class="job-menu-sub" style="top:280px;height:auto">
+                        <div class="popover">
+                            <i class="popover-left-triangle" style="top:5px;left:-35px;"></i>
+                                                    </div>
+                        <ul>
+                            <li class="clearfix">
+                                <div class="head-txt">万能求助</div>
+                                <div class="text">
+                                                                        <a href="plugin.php?id=xigua_hb&ac=cat&cat_id=13" class="job-classify-btn">万能求助</a>
+                                                                    </div>
+                            </li>
+                                                                                </ul>
+                    </div>
+                </div>
+                                <div class="box">
+                    <div class="first-item">
+                        <a href="https://nihaotas.com/plugin.php?id=xigua_hs" class="query-item">本地服务</a>
+                                                                                            </div>
+                    <div class="job-menu-sub" style="top:320px;height:auto">
+                        <div class="popover">
+                            <i class="popover-left-triangle" style="top:5px;left:-35px;"></i>
+                                                    </div>
+                        <ul>
+                            <li class="clearfix">
+                                <div class="head-txt">本地服务</div>
+                                <div class="text">
+                                                                        <a href="https://nihaotas.com/plugin.php?id=xigua_hs" class="job-classify-btn">本地服务</a>
+                                                                    </div>
+                            </li>
+                                                                                </ul>
+                    </div>
+                </div>
+                                <div class="box">
+                    <div class="first-item">
+                        <a href="plugin.php?id=xigua_hb&ac=cat&cat_id=15" class="query-item">商业推广</a>
+                                                                                            </div>
+                    <div class="job-menu-sub" style="top:360px;height:auto">
+                        <div class="popover">
+                            <i class="popover-left-triangle" style="top:5px;left:-35px;"></i>
+                                                    </div>
+                        <ul>
+                            <li class="clearfix">
+                                <div class="head-txt">商业推广</div>
+                                <div class="text">
+                                                                        <a href="plugin.php?id=xigua_hb&ac=cat&cat_id=15" class="job-classify-btn">商业推广</a>
+                                                                    </div>
+                            </li>
+                                                                                </ul>
+                    </div>
+                </div>
+                            </div>
+            <div class="middle banner">
+                <div class="ivu-carousel"  style="width:690px">
+                                        <div class="swiper-container pc_swiper">
+                        <div class="swiper-wrapper">
+                                                        <div class="swiper-slide"><a class='sli_img' data-color='' data-img='' href='javascript:void(0);' ><img src='http://magimg.youtasmania.com//xigua/20240222/170854404765d6502f988d8.jpg'/></a></div>
+                                                    </div>
+                        <div class="swiper-pagination"></div>
+                        <div class="swiper-button-next"></div>
+                        <div class="swiper-button-prev"></div>
+                    </div>
+                                    </div>
+            </div>
+            <div class="right job-video">
+                <div class="nav clearfix">
+                    <ul class="jav_right">
+                                                <li class="cur"><a class="title">最新发布</a></li>
+                                            </ul>
+                </div>
+                                <div class="content jav_right_bottom" >
+                                                            <a target="_blank" href="plugin.php?id=xigua_hb&ac=view&pubid=3391"  class="zixun-item source">
+                        <img src="http://magimg.youtasmania.com/pic/20250930/1759190110683191200.jpg" onerror="this.error=null;this.src='source/plugin/xigua_hb/static/img/zhanwei.png'" class="zixun-item-img">
+                        <div class="zixun-item-bd">
+                            <h4 class="zixun-bd-tt c-line-clamp2" style="-webkit-box-orient: vertical;">Kmarco09-30发布了交易市场信息</h4>
+                        </div>
+                    </a>
+                                                            <a target="_blank" href="plugin.php?id=xigua_hb&ac=view&pubid=3390"  class="zixun-item source">
+                        <img src="http://magimg.youtasmania.com/pic/20250929/175913930045150987.jpg" onerror="this.error=null;this.src='source/plugin/xigua_hb/static/img/zhanwei.png'" class="zixun-item-img">
+                        <div class="zixun-item-bd">
+                            <h4 class="zixun-bd-tt c-line-clamp2" style="-webkit-box-orient: vertical;">micdream7drs09-29发布了交易市场信息</h4>
+                        </div>
+                    </a>
+                                                            <a target="_blank" href="plugin.php?id=xigua_hb&ac=view&pubid=3389"  class="zixun-item source">
+                        <img src="http://magimg.youtasmania.com/pic/20250929/1759138703804329179.jpg" onerror="this.error=null;this.src='source/plugin/xigua_hb/static/img/zhanwei.png'" class="zixun-item-img">
+                        <div class="zixun-item-bd">
+                            <h4 class="zixun-bd-tt c-line-clamp2" style="-webkit-box-orient: vertical;">micdream7drs09-29发布了交易市场信息</h4>
+                        </div>
+                    </a>
+                                                            <a target="_blank" href="plugin.php?id=xigua_hb&ac=view&pubid=3388"  class="zixun-item source">
+                        <img src="http://magimg.youtasmania.com/pic/20250929/1759118398420904_88.jpg" onerror="this.error=null;this.src='source/plugin/xigua_hb/static/img/zhanwei.png'" class="zixun-item-img">
+                        <div class="zixun-item-bd">
+                            <h4 class="zixun-bd-tt c-line-clamp2" style="-webkit-box-orient: vertical;">paul小强09-29发布了招聘信息</h4>
+                        </div>
+                    </a>
+                                        <a target="_blank"  href="plugin.php?id=xigua_hb&ac=cat&cat_id=0" class="txt txt-link-more">查看更多</a>
+                </div>
+            </div>
+        </div>
+        <div class="quanzhi inner home-inner quanzhi_index1" data-new="2" style="min-height:340px">
+            <div class="left">
+                <div class="quanzhi-title">
+                    <div class="ele-pointer">最新信息</div>
+                </div>
+                <div class="quanzhi-logo ele-pointer"></div>
+                <div class="quanzhi-logo-txt ele-pointer">优质信息抢先看</div>
+                <div  class="quanzhi-recomand">
+                                                            <p>
+                        <a href="plugin.php?id=xigua_hb&ac=cat&cat_id=1" target="_blank" class="first">房屋出租</a>
+                        <em class="vline v-line-spc"></em>
+                        <a href="plugin.php?id=xigua_hb&ac=cat&cat_id=2" target="_blank" class="second">招聘求职</a>
+                    </p>
+                                        <p>
+                        <a href="plugin.php?id=xigua_hb&ac=cat&cat_id=4" target="_blank" class="first">交易市场</a>
+                        <em class="vline v-line-spc"></em>
+                        <a href="plugin.php?id=xigua_hb&ac=cat&cat_id=5" target="_blank" class="second">汽车交易</a>
+                    </p>
+                                        <p>
+                        <a href="plugin.php?id=xigua_hb&ac=cat&cat_id=6" target="_blank" class="first">生意买卖</a>
+                        <em class="vline v-line-spc"></em>
+                        <a href="plugin.php?id=xigua_hb&ac=cat&cat_id=9" target="_blank" class="second">机票转让</a>
+                    </p>
+                                    </div><a href="plugin.php?id=xigua_hb&ac=cat&cat_id=0" target="_blank"  class="quanzhi-more">查看更多</a>
+            </div>
+            <div class="right recomand-content clearfix">
+                <style>.quanzhi_index1 .recomand-content .item{height: 142px;}</style>
+                <div>
+                                        <a href="plugin.php?id=xigua_hb&ac=view&pubid=3391" target="_blank"  class="item" >
+        <img class="img_three_list" src="http://magimg.youtasmania.com/pic/20250930/1759190110683191200.jpg?x-oss-process=image/resize,h_480,w_480/format,jpg/quality,q_80" onerror="this.error=null;this.src='source/plugin/xigua_hb/static/img/zhanwei.png'" />
+    <div class="item-title ellipsis towrow3 towrow">
+<span class="mod_lv is-red">交易市场</span> Yonex nanoflare 500 原价249，就只用过几次150刀出手</div>
+<div class="job-salary-box job-salary-box2" style="margin-top:3px;height:44px">
+        <span class="card_car_tag blue0"><i>霍巴特 Battery Point </i></span><span class="card_car_tag blue1"><i>出售</i></span><span class="card_car_tag blue2"><i>其他</i></span></div>
+    <div class="job-bottom-u">
+        <div class="job-bottom-u-avatar"><img onerror="this.error=null;this.src='source/plugin/xigua_hb/static/img/zhanwei.png'" src="http://www.taschinese.com/uc_server/avatar.php?uid=812198&size=middle"></div><div class="username">k 2025-09-30</div>
+        <div class="y">
+            <div class="u-views">39</div>
+        </div>
+    </div>
+</a>                                        <a href="plugin.php?id=xigua_hb&ac=view&pubid=129" target="_blank"  class="item" >
+        <img class="img_three_list" src="http://magimg.youtasmania.com/pic/20240305/1709634935176674_952.jpg?x-oss-process=image/resize,h_480,w_480/format,jpg/quality,q_80" onerror="this.error=null;this.src='source/plugin/xigua_hb/static/img/zhanwei.png'" />
+    <div class="item-title ellipsis towrow3 towrow">
+<span class="mod_lv is-red">房租出租</span> 欢迎来到位于金斯顿的理想居住空间，坐落于ADVOCATE DRIVE！
+
+这座现代别墅/联排别墅...</div>
+<div class="job-salary-box job-salary-box2" style="margin-top:3px;height:44px">
+        <span class="card_car_tag blue0"><i>霍巴特 Kingston </i></span><span class="card_car_tag blue1"><i>249/周</i></span><span class="card_car_tag blue2"><i>单间</i></span></div>
+    <div class="job-bottom-u">
+        <div class="job-bottom-u-avatar"><img onerror="this.error=null;this.src='source/plugin/xigua_hb/static/img/zhanwei.png'" src="http://www.taschinese.com/uc_server/avatar.php?uid=810996&size=middle"></div><div class="username">Jim 2025-09-30</div>
+        <div class="y">
+            <div class="u-views">11.2W</div>
+        </div>
+    </div>
+</a>                                        <a href="plugin.php?id=xigua_hb&ac=view&pubid=2396" target="_blank"  class="item" >
+        <img class="img_three_list" src="http://magimg.youtasmania.com/pic/20250219/1739912383018019188.jpg?x-oss-process=image/resize,h_480,w_480/format,jpg/quality,q_80" onerror="this.error=null;this.src='source/plugin/xigua_hb/static/img/zhanwei.png'" />
+    <div class="item-title ellipsis towrow3 towrow">
+<span class="mod_lv is-red">房租出租</span> Kingston 陽光大套房日租短租！
+二樓有一間大雙人queen bed 一樓一件小雙人double bed...</div>
+<div class="job-salary-box job-salary-box2" style="margin-top:3px;height:44px">
+        <span class="card_car_tag blue0"><i>霍巴特 Kingston </i></span><span class="card_car_tag blue1"><i>300/周</i></span><span class="card_car_tag blue2"><i>单间</i></span></div>
+    <div class="job-bottom-u">
+        <div class="job-bottom-u-avatar"><img onerror="this.error=null;this.src='source/plugin/xigua_hb/static/img/zhanwei.png'" src="http://www.taschinese.com/uc_server/avatar.php?uid=812827&size=middle"></div><div class="username">顏s 2025-09-29</div>
+        <div class="y">
+            <div class="u-views">6.4W</div>
+        </div>
+    </div>
+</a>                                        <a href="plugin.php?id=xigua_hb&ac=view&pubid=3390" target="_blank"  class="item" >
+        <img class="img_three_list" src="http://magimg.youtasmania.com/pic/20250929/175913930045150987.jpg?x-oss-process=image/resize,h_480,w_480/format,jpg/quality,q_80" onerror="this.error=null;this.src='source/plugin/xigua_hb/static/img/zhanwei.png'" />
+    <div class="item-title ellipsis towrow3 towrow">
+<span class="mod_lv is-red">交易市场</span> 平底不粘锅$20 搪瓷炖锅$5</div>
+<div class="job-salary-box job-salary-box2" style="margin-top:3px;height:44px">
+        <span class="card_car_tag blue0"><i>霍巴特 Bridgewater </i></span><span class="card_car_tag blue1"><i>出售</i></span><span class="card_car_tag blue2"><i>家居用品</i></span></div>
+    <div class="job-bottom-u">
+        <div class="job-bottom-u-avatar"><img onerror="this.error=null;this.src='source/plugin/xigua_hb/static/img/zhanwei.png'" src="http://www.taschinese.com/uc_server/avatar.php?uid=801684&size=middle"></div><div class="username">Leighton 2025-09-29</div>
+        <div class="y">
+            <div class="u-views">239</div>
+        </div>
+    </div>
+</a>                                        <a href="plugin.php?id=xigua_hb&ac=view&pubid=3389" target="_blank"  class="item" >
+        <img class="img_three_list" src="http://magimg.youtasmania.com/pic/20250929/1759138703804329179.jpg?x-oss-process=image/resize,h_480,w_480/format,jpg/quality,q_80" onerror="this.error=null;this.src='source/plugin/xigua_hb/static/img/zhanwei.png'" />
+    <div class="item-title ellipsis towrow3 towrow">
+<span class="mod_lv is-red">交易市场</span> 小蚁摄像头夜视版 含数据线。功能正常不含储存卡 $15</div>
+<div class="job-salary-box job-salary-box2" style="margin-top:3px;height:44px">
+        <span class="card_car_tag blue0"><i>霍巴特 Bridgewater </i></span><span class="card_car_tag blue1"><i>出售</i></span><span class="card_car_tag blue2"><i>家居用品</i></span></div>
+    <div class="job-bottom-u">
+        <div class="job-bottom-u-avatar"><img onerror="this.error=null;this.src='source/plugin/xigua_hb/static/img/zhanwei.png'" src="http://www.taschinese.com/uc_server/avatar.php?uid=801684&size=middle"></div><div class="username">Leighton 2025-09-29</div>
+        <div class="y">
+            <div class="u-views">249</div>
+        </div>
+    </div>
+</a>                                        <a href="plugin.php?id=xigua_hb&ac=view&pubid=3332" target="_blank"  class="item" >
+        <img class="img_three_list" src="http://magimg.youtasmania.com/pic/20250920/1758298594670605171.jpg?x-oss-process=image/resize,h_480,w_480/format,jpg/quality,q_80" onerror="this.error=null;this.src='source/plugin/xigua_hb/static/img/zhanwei.png'" />
+    <div class="item-title ellipsis towrow3 towrow">
+<span class="mod_lv is-red">房租出租</span> 【Sandy Bay 招租 只招单人】</div>
+<div class="job-salary-box job-salary-box2" style="margin-top:3px;height:44px">
+        <span class="card_car_tag blue0"><i>霍巴特 Sandy Bay </i></span><span class="card_car_tag blue1"><i>260/周</i></span><span class="card_car_tag blue2"><i>单间</i></span></div>
+    <div class="job-bottom-u">
+        <div class="job-bottom-u-avatar"><img onerror="this.error=null;this.src='source/plugin/xigua_hb/static/img/zhanwei.png'" src="http://www.taschinese.com/uc_server/avatar.php?uid=813061&size=middle"></div><div class="username">Lorraine 2025-09-29</div>
+        <div class="y">
+            <div class="u-views">6.6K</div>
+        </div>
+    </div>
+</a>                                    </div>
+            </div>
+        </div><div class="quanzhi inner home-inner shixi" >
+    <div class="left">
+        <div class="quanzhi-title">
+            <div class="ele-pointer">热门商家</div>
+        </div>
+        <div class="quanzhi-logo ele-pointer quanzhi-logo-shixi"></div>
+        <div class="quanzhi-logo-txt ele-pointer">商家好店</div>
+        <div  class="quanzhi-recomand">
+                        <p>
+                <a target="_blank" href="plugin.php?id=xigua_hs&ac=hangye&hyid=2" class="first">接机包车</a>
+                <em class="vline v-line-spc"></em>
+                <a target="_blank" href="plugin.php?id=xigua_hs&ac=hangye&hyid=9" class="second">家政清洁</a>
+            </p>
+                        <p>
+                <a target="_blank" href="plugin.php?id=xigua_hs&ac=hangye&hyid=66" class="first">搬家物流</a>
+                <em class="vline v-line-spc"></em>
+                <a target="_blank" href="plugin.php?id=xigua_hs&ac=hangye&hyid=6" class="second">装修维护</a>
+            </p>
+                        <p>
+                <a target="_blank" href="plugin.php?id=xigua_hs&ac=hangye&hyid=3" class="first">汽车服务</a>
+                <em class="vline v-line-spc"></em>
+                <a target="_blank" href="plugin.php?id=xigua_hs&ac=hangye&hyid=4" class="second">留学移民</a>
+            </p>
+                        <p>
+                <a target="_blank" href="plugin.php?id=xigua_hs&ac=hangye&hyid=5" class="first">教育培训</a>
+                <em class="vline v-line-spc"></em>
+                <a target="_blank" href="plugin.php?id=xigua_hs&ac=hangye&hyid=8" class="second">专业人士</a>
+            </p>
+                    </div>
+        <a target="_blank" href="plugin.php?id=xigua_hs&ac=hangye&hyid=0"  class="quanzhi-more">查看更多</a>
+    </div>
+    <div class="right recomand-content clearfix">
+        <div>
+                        <a target="_blank" href="plugin.php?id=xigua_hs&ac=view&shid=207" class="shixi-item"><img src="http://www.taschinese.com/source/plugin/xigua_hb/pics/202102/25/161424045460375ac65da00.jpg.jpg?x-oss-process=image/resize,h_400,w_400/format,jpg/quality,q_80" class="img" onerror="this.error=null;this.src='source/plugin/xigua_hb/static/img/zhanwei.png'" style="border-radius:0" alt="">
+                <div class="job-compnay ellipsis">Atelier CMCC</div>
+            </a>
+                        <a target="_blank" href="plugin.php?id=xigua_hs&ac=view&shid=205" class="shixi-item"><img src="http://magimg.youtasmania.com/pic/20210304/1614825968313784_376.jpg?x-oss-process=image/resize,h_400,w_400/format,jpg/quality,q_80" class="img" onerror="this.error=null;this.src='source/plugin/xigua_hb/static/img/zhanwei.png'" style="border-radius:0" alt="">
+                <div class="job-compnay ellipsis">KOOPS HOMES</div>
+            </a>
+                        <a target="_blank" href="plugin.php?id=xigua_hs&ac=view&shid=148" class="shixi-item"><img src="http://app.youtasmania.com//core/attachment/attachment/attach?aid=137054" class="img" onerror="this.error=null;this.src='source/plugin/xigua_hb/static/img/zhanwei.png'" style="border-radius:0" alt="">
+                <div class="job-compnay ellipsis">Keystone accounting</div>
+            </a>
+                        <a target="_blank" href="plugin.php?id=xigua_hs&ac=view&shid=244" class="shixi-item"><img src="http://magimg.youtasmania.com/pic/20210507/1620352185144187925.jpg?x-oss-process=image/resize,h_400,w_400/format,jpg/quality,q_80" class="img" onerror="this.error=null;this.src='source/plugin/xigua_hb/static/img/zhanwei.png'" style="border-radius:0" alt="">
+                <div class="job-compnay ellipsis">Liang Landscaping and concreting </div>
+            </a>
+                        <a target="_blank" href="plugin.php?id=xigua_hs&ac=view&shid=223" class="shixi-item"><img src="http://magimg.youtasmania.com/pic/20210410/1618023447458799795.jpg?x-oss-process=image/resize,h_400,w_400/format,jpg/quality,q_80" class="img" onerror="this.error=null;this.src='source/plugin/xigua_hb/static/img/zhanwei.png'" style="border-radius:0" alt="">
+                <div class="job-compnay ellipsis">Goku悟空科技维修开发</div>
+            </a>
+                        <a target="_blank" href="plugin.php?id=xigua_hs&ac=view&shid=7" class="shixi-item"><img src="" class="img" onerror="this.error=null;this.src='source/plugin/xigua_hb/static/img/zhanwei.png'" style="border-radius:0" alt="">
+                <div class="job-compnay ellipsis">你好塔州</div>
+            </a>
+                        <a target="_blank" href="plugin.php?id=xigua_hs&ac=view&shid=168" class="shixi-item"><img src="http://app.youtasmania.com//core/attachment/attachment/attach?aid=146611" class="img" onerror="this.error=null;this.src='source/plugin/xigua_hb/static/img/zhanwei.png'" style="border-radius:0" alt="">
+                <div class="job-compnay ellipsis">Ausunland Accounting 澳纽税务</div>
+            </a>
+                        <a target="_blank" href="plugin.php?id=xigua_hs&ac=view&shid=4" class="shixi-item"><img src="https://www.taschinese.com/source/plugin/xigua_hb/cache/15512442925c761c049af98.jpeg?x-oss-process=image/resize,h_400,w_400/format,jpg/quality,q_80" class="img" onerror="this.error=null;this.src='source/plugin/xigua_hb/static/img/zhanwei.png'" style="border-radius:0" alt="">
+                <div class="job-compnay ellipsis">蓝山旅馆</div>
+            </a>
+                        <a target="_blank" href="plugin.php?id=xigua_hs&ac=view&shid=3" class="shixi-item"><img src="" class="img" onerror="this.error=null;this.src='source/plugin/xigua_hb/static/img/zhanwei.png'" style="border-radius:0" alt="">
+                <div class="job-compnay ellipsis">樱花</div>
+            </a>
+                        <a target="_blank" href="plugin.php?id=xigua_hs&ac=view&shid=170" class="shixi-item"><img src="http://app.youtasmania.com//core/attachment/attachment/attach?aid=148174" class="img" onerror="this.error=null;this.src='source/plugin/xigua_hb/static/img/zhanwei.png'" style="border-radius:0" alt="">
+                <div class="job-compnay ellipsis">Inco Nest</div>
+            </a>
+                    </div>
+    </div>
+</div>
+        <div class="brand-box" >
+            <div class="inner home-inner brand-box-content clearfix">
+                <p class="brand-box-title">你好塔州</p>
+                <div class="brand-box-container" style="display:flex">
+                    <dl>
+                        <dt>83352306+</dt>
+                        <dd>信息浏览量</dd>
+                    </dl>
+                                        <dl>
+                        <dt>222+</dt>
+                        <dd>已入驻商家</dd>
+                    </dl>
+                                        <dl>
+                        <dt>3390+</dt>
+                        <dd>发布数</dd>
+                    </dl>
+                    <dl>
+                        <dt>1239+</dt>
+                        <dd>分享量<s style="visibility:hidden">量</s></dd>
+                    </dl>
+                </div>
+            </div>
+        </div>
+    </div><div class="zp-footer" >
+    <div class="inner home-inner">
+        <div class="footer-about clearfix">
+                        <dl class="dlr">
+                <dt></dt>
+                <dd>
+                                        <a href="" target="_blank" ></a>
+                                    </dd>
+            </dl>
+                        <dl style="margin-top:-10px;float:right;">
+                <dd>
+                    <div class="wise-app-box"><img src=""></div>
+                    <p class="wise-app-tip">手机扫一扫，轻松找信息</p>
+                </dd>
+            </dl>
+        </div>
+    </div>
+    </div>
+</div>
+<div id="sidebar-buttons">
+    <a id="weixin-qrcode-login" href="javascript:;"><i class="iconfont icon-shouji f26"></i><div class="frton">手机访问</div></a>
+    <a id="online-button" href="javascript:;"><i class="iconfont icon-sixin2 f26"></i><div class="frton">联系客服</div></a>
+    <a id="back-to-top" href="javascript:;"><i class="iconfont icon-iconfontarrowup f26"></i><div class="frton">返回顶部</div></a>
+    <div id="qrcode_app" class="qrcode-login-dialog cl" style="display:none;width:150px">
+                    </div>
+    <div id="qrcode_kefu" class="qrcode-login-dialog cl" style="display:none;width:150px">
+                <div class="z"><img src="https://nihaotas.com/pic/tasbro.jpg"><p>联系客服</p></div>
+            </div>
+</div>
+<script>
+function hb_jump(jpurl) {
+    window.location.href = jpurl;
+}
+function show_loadmore(){
+    $('.load-more').show();
+    $('.weui-loadmore').hide();
+}
+function hide_loadmore(){
+    $('.load-more').hide();
+    $('.weui-loadmore').show();
+}
+$(document).on('click','#back-to-top', function () {$('body,html').animate({scrollTop: 0}, 300);return false;});
+$('.link-share').hover(function () {
+    $('.share-panel').show();
+}, function () {
+    $('.share-panel').hide();
+});
+$('.apply-btn2').hover(function () {
+    $(this).parent().find('.share-panel2').show();
+}, function () {
+    $(this).parent().find('.share-panel2').hide();
+});
+$('.publish').hover(function () {
+    $(this).parent().find('.share-panel3').show();
+}, function () {
+    $(this).parent().find('.share-panel3').hide();
+});
+$('.header_user_vatar').hover(function () {
+    $(this).find('.share-panel3').show();
+}, function () {
+    $(this).find('.share-panel3').hide();
+});
+$('.shixi-item').hover(function () {
+    $(this).find('.innner_shqr').show();
+}, function () {
+    $(this).find('.innner_shqr').hide();
+});
+$('#sidebar-buttons a').hover(function(){
+    var that = $(this);
+    that.addClass('hover_sidebar');
+    console.log(that.attr('id'));
+    if(that.attr('id')=='weixin-qrcode-login'){
+        $('#qrcode_app').show();
+    }else if(that.attr('id')=='online-button'){
+        $('#qrcode_kefu').show();
+    }
+},function(){
+    var that = $(this);
+    that.removeClass('hover_sidebar');
+    if(that.attr('id')=='weixin-qrcode-login'){
+        $('#qrcode_app').hide();
+    }else if(that.attr('id')=='online-button'){
+        $('#qrcode_kefu').hide();
+    }
+});
+$(document).on('click','.jav_right li', function () {
+    var that = $(this);
+    that.parent().find('li').removeClass('cur');
+    that.addClass('cur');
+    $('.jav_right_bottom').hide().eq(that.index()).show();
+});
+$(document).on('click','.checkit', function () {
+    if($(this).is(':checked')){
+        hb_jump($(this).data('href'));
+    }else{
+        hb_jump($(this).data('href')+'&orderby=');
+    }
+});
+var swiper = new Swiper('.pc_swiper', {
+    slidesPerView: 1,
+    loop: true,
+    autoplay: {
+        delay: 5000,
+        disableOnInteraction: true,
+    },
+    pagination: {
+        el: '.swiper-pagination',
+        clickable: true,
+    },
+    navigation: {
+        nextEl: '.swiper-button-next',
+        prevEl: '.swiper-button-prev',
+    },
+});
+if ($("#list").length> 0) {
+    list_load_more();
+    }
+$(document).on('click','.load-more', function () {
+    list_load_more();
+});
+function list_load_more() {
+    if (page <= 0 || typeof loadingurl == 'undefined') {
+        return;
+    }
+    if (!loadingurl) {
+        return;
+    }
+    if (lm) {
+        return;
+    }
+    lm = true;
+    $.ajax({
+        type: 'get', url: loadingurl + '' + page + _URLEXT, dataType: 'xml', success: function (data) {
+            if (null == data) {
+                alert(ERROR_TIP);
+                return false;
+            }
+            var s = $.trim(data.lastChild.firstChild.nodeValue);
+            if (!s) {
+                page = -1;
+                hide_loadmore();
+                return;
+            }
+            show_loadmore();
+            $("#list").append(s);
+            lm = false;
+            console.log('page:' + page);
+            if (typeof loadingCallback !== 'undefined') {
+                loadingCallback();
+            }
+            page++;
+        }, error: function () {
+            hide_loadmore();
+            lm = false;
+        }
+    });
+}
+$(document).on('click','.apply-btn', function () {
+    var that = $(this);
+    console.log(that.data('mobile'));
+    if(that.data('mobile')){
+        that.html(that.data('mobile'));
+    }else{
+    }
+});
+function IEVersion() {
+    var userAgent = navigator.userAgent;
+    var isIE = userAgent.indexOf("compatible")> -1 && userAgent.indexOf("MSIE")> -1;
+    var isEdge = userAgent.indexOf("Edge")> -1 && !isIE;
+    var isIE11 = userAgent.indexOf('Trident')> -1 && userAgent.indexOf("rv:11.0")> -1;
+    if (isIE) {
+        var reIE = new RegExp("MSIE (\\d+\\.\\d+);");
+        reIE.test(userAgent);
+        var fIEVersion = parseFloat(RegExp["$1"]);
+        if (fIEVersion == 7) {
+            return 7;
+        } else if (fIEVersion == 8) {
+            return 8;
+        } else if (fIEVersion == 9) {
+            return 9;
+        } else if (fIEVersion == 10) {
+            return 10;
+        } else {
+            return 6;
+        }
+    } else if (isEdge) {
+        return 'edge';
+    } else if (isIE11) {
+        return 11;
+    } else {
+        return 100;
+    }
+}
+if (IEVersion()<10) {
+    function closeCurrentPage() {
+        location.href = "about:blank";
+    }
+    var d = document.createElement("div");
+    d.className = "update-browse";
+    var dialog = '\
+        <section class="dialog-wrap active" style="position: fixed;left: 0;right: 0;top: 0;bottom: 0;-webkit-box-pack: center;-ms-flex-pack: center;justify-content: center;-webkit-box-align: center;-ms-flex-align: center;align-items: center;z-index: 4000;display: -webkit-box;display: -ms-flexbox;display: flex;-webkit-box-orient: vertical;-webkit-box-direction: normal;-ms-flex-direction: column;flex-direction: column;">\
+            <div class="overlay" style="display: block;background: rgba(0, 0, 0, 0.7);position: fixed;left: 0;right: 0;top: 0;bottom: 0;z-index: 4000;"></div>\
+            <div class="dialog" style="display: block;position: relative;width: 480px;background: #fff;border-radius: 5px;overflow: hidden;z-index: 4005;margin: 0 auto;">\
+                <div class="close-btn" onclick="closeDialog()" style="position: absolute;right: 0;top: 0;width: 55px;height: 50px;text-align: center;padding-top: 20px;cursor: pointer;">\
+                    <i class="icon close-icon" style="width: 12px;height: 12px;display: inline-block;"></i>\
+                </div>\
+                <div class="dialog-bd" style="padding: 48px 20px;text-align: center;width: 230px;margin: 0 auto;">\
+                    <h3 class="bd-tt" style="font-size: 18px;font-weight: normal;line-height: 18px; margin-bottom: 36px;color: #000;">升级您的浏览器</h3>\
+                        <div class="bd-txt" style="text-align: left;line-height: 28px;font-size: 16px;letter-spacing: 0;">您的IE浏览器版本过低，为了更好的体验，请尽快升级您的浏览器。</div>\
+                </div>\
+            </div>\
+        </section>';
+
+    d.innerHTML = dialog;
+    var s = document.getElementsByTagName("body")[0];
+    s.insertBefore(d, s.firstChild);
+
+    function closeDialog() {
+        var parent = document.getElementsByTagName("body")[0]
+        var child = document.getElementsByClassName("update-browse")[0];
+        parent.removeChild(child);
+    }
+}
+$(document).on('click','.search-btn', function () {
+    $('#searchForm').submit();
+});
+$('.position-sel').hover(function () {
+    $('.industry-box').show();
+},function () {
+    $('.industry-box').hide();
+});
+$(document).on('click','.industry-box a', function () {
+    var that = $(this);
+    $('#searchv').html(that.data('txt'));
+    $('input[name="id"]').val(that.data('id'));
+    $('input[name="ac"]').val(that.data('ac'));
+    $('.industry-box').hide();
+});
+if (typeof _URLEXT !== 'undefined' && _URLEXT !== '&' && _URLEXT!=='' && _URLEXT) {
+    $('a').each(function () {
+        var that = $(this);
+        var thhf = that.attr('href');
+        if (thhf && thhf.indexOf('javascript') === -1 && thhf.indexOf('tel') === -1&& thhf.indexOf('http://') === -1&& thhf.indexOf('https://') === -1 && thhf.indexOf('sms') === -1 && thhf.indexOf('st=') === -1&& thhf.indexOf('wx') === -1) {
+            var nehref = '';
+            if (thhf.indexOf('?') === -1) {
+                nehref = thhf.replace(_URLEXT, '') + '?' + _URLEXT;
+            } else {
+                nehref = thhf.replace(_URLEXT, '') + _URLEXT;
+            }
+            that.attr('href', nehref);
+        }
+    });
+}
+</script>
+</body>
+</html>
